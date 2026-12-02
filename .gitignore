@@ -1,0 +1,52 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Reference audio / scores / built artifacts / videos are large and
+# project-specific. Keep them outside version control.
+data/scores/*
+data/reference_audio/*
+data/built/*
+data/movie/*
+!data/scores/.gitkeep
+!data/reference_audio/.gitkeep
+!data/built/.gitkeep
+
+# Editor/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Plots / scratch
+*.png
+
+# Vendored binaries (FluidSynth etc.) - install locally
+vendor/
+
+# Config files hold per-machine launcher/device settings (settings.launcher,
+# mic_device, loopback_device etc.) that get persisted on save and shouldn't
+# be committed.
+config/*
+
+# Debug scripts
+debug_*.py
+*.pdf
+scratch/
+
+# Claude
+# settings.local.json は端末固有なので除外。rules/・settings.json（hooks
+# 設定）・hooks/ はプロジェクトの規約なので追跡する。
+.claude/*
+!.claude/rules/
+!.claude/settings.json
+!.claude/hooks/
